@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+  font-family: monospace;
+}
+
+.word {
+  position: absolute;
+  color: #ff4d6d;
+  font-size: 14px;
+  pointer-events: none;
+  white-space: nowrap;
+}
